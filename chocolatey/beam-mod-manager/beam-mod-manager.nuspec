@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>beam-mod-manager</id>
-    <version>0.11.0</version>
+    <version>0.11.1</version>
     <title>Beam Mod Manager</title>
     <authors>NickTheGrizzly</authors>
     <owners>NickTheGrizzly</owners>
@@ -13,11 +13,12 @@
     <packageSourceUrl>https://github.com/NickTheGrizzly/beam-mod-manager-releases/tree/main/chocolatey/beam-mod-manager</packageSourceUrl>
     <docsUrl>https://beammodmanager.com/faq</docsUrl>
     <bugTrackerUrl>https://discord.gg/dR43TEaQ4f</bugTrackerUrl>
-    <releaseNotes>- New: BMM Wrapped 2026. A scrolling recap of everything BMM has on record for you: your library, your Loadouts, the creators behind your mods, your records and a title that sums up your year. Open it from the banner on the library page, the Driving Stats page or Settings. The banner and the Driving Stats button show up in December and January; Settings keeps it all year. It’s free for everyone.
-- Driving numbers start at BMM’s first reading of your BeamNG stats, and every figure says so right on screen. A scene with too little to say is left out instead of showing zeros.
-- It has its own soundtrack. The speaker button at the top right opens a volume bar and a quick mute, and BMM remembers your choice.
-- Take it with you: three image formats (story, square and wide) that you can copy or save. Each can include a screenshot of your library, and you can leave it out.
-- Everything is counted on your PC. Nothing is uploaded.
+    <releaseNotes>- Fixed: a mod you deleted could come back after a BeamNG session. Deleting a mod now also removes any leftover link to it that BMM made in BeamNG’s mods folder, and the automatic import after you close the game no longer adds a mod you removed back to your library. If a copy of it is still in the mods folder, BMM tells you once and leaves that file alone.
+- Loadouts now show mods that are missing from your library. They stay in the list, faded and marked Missing, on the Loadouts page and in the editor. You can remove one, open its official page, or switch to a different version that is in your library.
+- Click a Loadout’s cover image to open it.
+- The offer to share today’s card after you play is now a small window that stays until you close it, so it’s no longer easy to miss. It has a link to turn the offer off.
+- Mod updates now show that they’re running: a progress bar at the top of the app, and the mod’s own button says it’s updating. Other update buttons say why they have to wait.
+- New Instagram and Threads links in the sidebar and Settings.
 
 Full changelog: https://beammodmanager.com/changelog/</releaseNotes>
     <copyright>Copyright © 2026 NickTheGrizzly</copyright>
