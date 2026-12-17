@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>beam-mod-manager</id>
-    <version>0.9.8</version>
+    <version>0.11.0</version>
     <title>Beam Mod Manager</title>
     <authors>NickTheGrizzly</authors>
     <owners>NickTheGrizzly</owners>
@@ -13,11 +13,13 @@
     <packageSourceUrl>https://github.com/NickTheGrizzly/beam-mod-manager-releases/tree/main/chocolatey/beam-mod-manager</packageSourceUrl>
     <docsUrl>https://beammodmanager.com/faq</docsUrl>
     <bugTrackerUrl>https://discord.gg/dR43TEaQ4f</bugTrackerUrl>
-    <releaseNotes>- Mod Health (Player and Supporter) now spots mods that are packed in a way BeamNG can’t load: everything wrapped in an extra folder inside the zip, or a zip that only holds other zips. They show up in a new “Won’t load: packaged wrong” section and count toward the sidebar badge.
-- Open one of those mods and its details explain what’s wrong and how to fix it, including the name of the extra folder.
-- After updating, BMM asks for a one-time rescan so it can check every mod’s packaging.
+    <releaseNotes>- New: BMM Wrapped 2026. A scrolling recap of everything BMM has on record for you: your library, your Loadouts, the creators behind your mods, your records and a title that sums up your year. Open it from the banner on the library page, the Driving Stats page or Settings. The banner and the Driving Stats button show up in December and January; Settings keeps it all year. It’s free for everyone.
+- Driving numbers start at BMM’s first reading of your BeamNG stats, and every figure says so right on screen. A scene with too little to say is left out instead of showing zeros.
+- It has its own soundtrack. The speaker button at the top right opens a volume bar and a quick mute, and BMM remembers your choice.
+- Take it with you: three image formats (story, square and wide) that you can copy or save. Each can include a screenshot of your library, and you can leave it out.
+- Everything is counted on your PC. Nothing is uploaded.
 
-Full changelog: https://beammodmanager.com/#changelog</releaseNotes>
+Full changelog: https://beammodmanager.com/changelog/</releaseNotes>
     <copyright>Copyright © 2026 NickTheGrizzly</copyright>
     <tags>beamng beamng-drive beammp mod-manager mods modding load-outs game-utility freeware</tags>
     <summary>Free mod manager for BeamNG.drive and BeamMP with instant hardlink switching.</summary>
