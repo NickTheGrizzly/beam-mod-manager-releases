@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>beam-mod-manager</id>
-    <version>0.11.1</version>
+    <version>0.11.2</version>
     <title>Beam Mod Manager</title>
     <authors>NickTheGrizzly</authors>
     <owners>NickTheGrizzly</owners>
@@ -13,12 +13,12 @@
     <packageSourceUrl>https://github.com/NickTheGrizzly/beam-mod-manager-releases/tree/main/chocolatey/beam-mod-manager</packageSourceUrl>
     <docsUrl>https://beammodmanager.com/faq</docsUrl>
     <bugTrackerUrl>https://discord.gg/dR43TEaQ4f</bugTrackerUrl>
-    <releaseNotes>- Fixed: a mod you deleted could come back after a BeamNG session. Deleting a mod now also removes any leftover link to it that BMM made in BeamNG’s mods folder, and the automatic import after you close the game no longer adds a mod you removed back to your library. If a copy of it is still in the mods folder, BMM tells you once and leaves that file alone.
-- Loadouts now show mods that are missing from your library. They stay in the list, faded and marked Missing, on the Loadouts page and in the editor. You can remove one, open its official page, or switch to a different version that is in your library.
-- Click a Loadout’s cover image to open it.
-- The offer to share today’s card after you play is now a small window that stays until you close it, so it’s no longer easy to miss. It has a link to turn the offer off.
-- Mod updates now show that they’re running: a progress bar at the top of the app, and the mod’s own button says it’s updating. Other update buttons say why they have to wait.
-- New Instagram and Threads links in the sidebar and Settings.
+    <releaseNotes>- Mod Health: conflicts are now listed as pairs of mods. Open a pair to see the files both mods contain, split into files that differ (marked High, Medium or Low for how much they matter) and files that are the same in both. Nothing is compared until you open a pair, and Beam Mod Manager does not say which mod’s file the game uses.
+- Test with one off: turn one mod of a pair off to see if a problem goes away. A bar stays on screen with a Turn back on button until you turn it back on or close the app. A mod held on by an Always On Loadout stays on.
+- When many mods share one car or map name, they are shown as one group. Pick any two to compare.
+- Two copies or two versions of the same mod are listed separately under Same mod.
+- New in the mod details: Inside this mod. It lists the vehicles, configurations and maps in a mod’s zip. Free for everyone.
+- The conflicts explanation is reworded. A shared car or folder name alone does not mean files overlap, and add-ons for the same car often share one.
 
 Full changelog: https://beammodmanager.com/changelog/</releaseNotes>
     <copyright>Copyright © 2026 NickTheGrizzly</copyright>
