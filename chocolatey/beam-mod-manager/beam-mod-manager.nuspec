@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>beam-mod-manager</id>
-    <version>0.11.2</version>
+    <version>0.11.3</version>
     <title>Beam Mod Manager</title>
     <authors>NickTheGrizzly</authors>
     <owners>NickTheGrizzly</owners>
@@ -13,12 +13,16 @@
     <packageSourceUrl>https://github.com/NickTheGrizzly/beam-mod-manager-releases/tree/main/chocolatey/beam-mod-manager</packageSourceUrl>
     <docsUrl>https://beammodmanager.com/faq</docsUrl>
     <bugTrackerUrl>https://discord.gg/dR43TEaQ4f</bugTrackerUrl>
-    <releaseNotes>- Mod Health: conflicts are now listed as pairs of mods. Open a pair to see the files both mods contain, split into files that differ (marked High, Medium or Low for how much they matter) and files that are the same in both. Nothing is compared until you open a pair, and Beam Mod Manager does not say which mod’s file the game uses.
-- Test with one off: turn one mod of a pair off to see if a problem goes away. A bar stays on screen with a Turn back on button until you turn it back on or close the app. A mod held on by an Always On Loadout stays on.
-- When many mods share one car or map name, they are shown as one group. Pick any two to compare.
-- Two copies or two versions of the same mod are listed separately under Same mod.
-- New in the mod details: Inside this mod. It lists the vehicles, configurations and maps in a mod’s zip. Free for everyone.
-- The conflicts explanation is reworded. A shared car or folder name alone does not mean files overlap, and add-ons for the same car often share one.
+    <releaseNotes>- Mod Health: new “Last session” check. Beam Mod Manager reads BeamNG’s own log after you close the game, or when you click Check the last session, and lists what the game reported: fatal script errors, textures and materials it could not load, files it could not read, slow script extensions and more. For Player and Supporter members.
+- Each line says how it was matched to a mod, in plain words: the log names the mod, the log names a file in the mod, possibly this mod, or not matched. It never says a mod caused a problem. Any mod can write lines into that log, so the lists show what the log says, not what happened.
+- The check also shows what the log says the game mounted: zips Beam Mod Manager linked, zips mounted from another place, and unpacked folders.
+- The log is only read. Nothing from it is saved, exported or sent anywhere, and folder paths with your Windows user name are hidden before anything is shown.
+- Mod Health: new “BeamNG’s repo folder” check, free for everyone. It finds mods you have turned on here that also have a copy in the game’s own repo folder, which usually means you are subscribed to them in the game. Nothing in that folder is changed.
+- Loadouts: Compare. Pick two Loadouts to see which mods are in both, which are only in one, and where they hold different versions or two copies of the same mod. Comparing changes nothing. Free for everyone.
+- Loadouts: Add to active. Turns on a Loadout’s mods without turning anything off. A mod is left out, and named, when another version of it is already on. A restore point is saved first. Free for everyone.
+- Activating a Loadout, adding one, restoring a restore point and switching a mod’s version now wait for each other: starting one while another is still running is refused with a message.
+- The warning shown when you turn on a mod that is also in BeamNG’s repo folder is reworded. It no longer says the game will load the mod twice, which Beam Mod Manager cannot know.
+- Faster: Beam Mod Manager no longer reads the whole BeamNG log just to find the game version.
 
 Full changelog: https://beammodmanager.com/changelog/</releaseNotes>
     <copyright>Copyright © 2026 NickTheGrizzly</copyright>
