@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>beam-mod-manager</id>
-    <version>0.12.0</version>
+    <version>0.13.0</version>
     <title>Beam Mod Manager</title>
     <authors>NickTheGrizzly</authors>
     <owners>NickTheGrizzly</owners>
@@ -13,18 +13,21 @@
     <packageSourceUrl>https://github.com/NickTheGrizzly/beam-mod-manager-releases/tree/main/chocolatey/beam-mod-manager</packageSourceUrl>
     <docsUrl>https://beammodmanager.com/faq</docsUrl>
     <bugTrackerUrl>https://discord.gg/dR43TEaQ4f</bugTrackerUrl>
-    <releaseNotes>- Your library is scanned again once after this update, so Beam Mod Manager can read the new details below. It happens by itself at the next start and changes none of your files.
-- Mod Health: new “Replaces game files” check. Beam Mod Manager compares the file names in each mod with BeamNG’s own files and lists the mods that replace one, rated by how far it reaches: every car, the whole game, one feature, shared parts, one car or one map. For Player and Supporter members.
-- When a mod’s copy of a core game file does not contain functions or entries that your BeamNG version has, the check says which ones and what that file is for, such as lights and signals or smoke and sparks. Those mods count in the Mod Health badge and get a mark on their card.
-- Before BeamNG starts, a dialog names active mods that replace a core game file and are missing parts. You can turn them off and launch, launch anyway, or cancel. Starting the game through BeamMP’s own launcher shows no dialog.
-- A mod file that is the same as the game’s own file is listed separately and is not rated. You can ignore a mod for the current BeamNG version; it is checked again after the next game update.
-- The check only reads the BeamNG install folder. Nothing in it is changed. A mod listed here may be replacing the file on purpose, and Beam Mod Manager cannot see which copy the game uses.
-- Mod Health: new “Program files” section. It lists mods that contain files such as .exe, .bat, .ps1 or .msi. BeamNG mods do not need them. Beam Mod Manager has not checked what they do. For Player and Supporter members.
-- Mod details: “Inside this mod” now says how many script files a mod contains, whether one of them starts with the mod, and how many program files it has. Free for everyone.
-- Duplicates: “Likely the same mod” now also finds two zips that hold mostly the same files under different names, when they add the same car or map. Each group says why it was grouped. Your Duplicates count can go up after this update. Nothing is removed automatically.
-- Duplicates: file names that differ only in a version after an underscore, such as _v2.10 and _v2.11, are now recognised as the same mod.
-- For mod creators: the bmm.json marker can now carry a version, a homepage link and a changelog link. They are shown in the mod’s details as “From the creator”, with a note that Beam Mod Manager has not verified them.
-- The conflict list now names active mods whose file list is too long to compare.
+    <releaseNotes>- New: Downloads Inbox. Beam Mod Manager lists the mods you download, and you tick the ones you want. Look for the green button in the sidebar. Free for everyone, on from the start, and you can turn it off in Settings.
+- The Downloads Inbox moves the mods you pick into Mod Storage, so there is nothing left to clean up in Downloads. Files you don’t pick are left alone.
+- An incomplete or damaged download is listed with two buttons: show the file in Explorer, or move it to the Recycle Bin.
+- Every file from the Downloads Inbox or a pack is checked before it comes into your library, so a broken or half-finished download is not imported.
+- When a download is another version of a mod you have, its row says so and names the Loadouts that would switch to it. Other Loadouts keep their version and show “Newer build in library” with a new Use it button.
+- For an Always On Loadout named on the row, the new version is turned on and the old one is turned off right after the import. While BeamNG runs, the Loadout keeps the version it has.
+- New: Unpack. A zip that only holds other mod zips does not work in BeamNG. Click Unpack on its card, in Mod Health or in the Downloads Inbox, and Beam Mod Manager puts the mods inside into your library. For Player and Supporter members.
+- After unpacking, the pack goes to the Recycle Bin, also one from Downloads, but only when every mod in it is confirmed to be in your library. Otherwise it stays, and Beam Mod Manager names what is missing.
+- Fixed: an unusual zip could show an “error in the main process” box while your library was being scanned.
+- Fixed: a mod you added could show up under the name, picture and tags of another mod whose file had been deleted outside Beam Mod Manager.
+- Fixed: on drives that have held very many files, two different files could be mistaken for the same one when Beam Mod Manager checked whether a file is its own.
+- You can now open the full Wall of Supporters while you set up Beam Mod Manager for the first time.
+- The note about program files inside a mod is clearer: you do not need to open them to play, and should only open them if you trust the creator.
+- When the drive is full during an import, the message now says so.
+- The update window now says that updates are signed and that Beam Mod Manager checks the signature before installing.
 
 Full changelog: https://beammodmanager.com/changelog/</releaseNotes>
     <copyright>Copyright © 2026 NickTheGrizzly</copyright>
