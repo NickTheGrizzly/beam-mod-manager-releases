@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>beam-mod-manager</id>
-    <version>0.13.0</version>
+    <version>0.14.0</version>
     <title>Beam Mod Manager</title>
     <authors>NickTheGrizzly</authors>
     <owners>NickTheGrizzly</owners>
@@ -13,21 +13,14 @@
     <packageSourceUrl>https://github.com/NickTheGrizzly/beam-mod-manager-releases/tree/main/chocolatey/beam-mod-manager</packageSourceUrl>
     <docsUrl>https://beammodmanager.com/faq</docsUrl>
     <bugTrackerUrl>https://discord.gg/dR43TEaQ4f</bugTrackerUrl>
-    <releaseNotes>- New: Downloads Inbox. Beam Mod Manager lists the mods you download, and you tick the ones you want. Look for the green button in the sidebar. Free for everyone, on from the start, and you can turn it off in Settings.
-- The Downloads Inbox moves the mods you pick into Mod Storage, so there is nothing left to clean up in Downloads. Files you don’t pick are left alone.
-- An incomplete or damaged download is listed with two buttons: show the file in Explorer, or move it to the Recycle Bin.
-- Every file from the Downloads Inbox or a pack is checked before it comes into your library, so a broken or half-finished download is not imported.
-- When a download is another version of a mod you have, its row says so and names the Loadouts that would switch to it. Other Loadouts keep their version and show “Newer build in library” with a new Use it button.
-- For an Always On Loadout named on the row, the new version is turned on and the old one is turned off right after the import. While BeamNG runs, the Loadout keeps the version it has.
-- New: Unpack. A zip that only holds other mod zips does not work in BeamNG. Click Unpack on its card, in Mod Health or in the Downloads Inbox, and Beam Mod Manager puts the mods inside into your library. For Player and Supporter members.
-- After unpacking, the pack goes to the Recycle Bin, also one from Downloads, but only when every mod in it is confirmed to be in your library. Otherwise it stays, and Beam Mod Manager names what is missing.
-- Fixed: an unusual zip could show an “error in the main process” box while your library was being scanned.
-- Fixed: a mod you added could show up under the name, picture and tags of another mod whose file had been deleted outside Beam Mod Manager.
-- Fixed: on drives that have held very many files, two different files could be mistaken for the same one when Beam Mod Manager checked whether a file is its own.
-- You can now open the full Wall of Supporters while you set up Beam Mod Manager for the first time.
-- The note about program files inside a mod is clearer: you do not need to open them to play, and should only open them if you trust the creator.
-- When the drive is full during an import, the message now says so.
-- The update window now says that updates are signed and that Beam Mod Manager checks the signature before installing.
+    <releaseNotes>- New: Beam Mod Manager speaks German and Russian. Every screen, message, tooltip and share image, the tray menu and the page you see after connecting Patreon are translated. Free for everyone.
+- Beam Mod Manager uses the first language in your Windows settings. You can choose System, English, Deutsch or Русский in Settings under Language at any time. It changes right away, without a restart.
+- If this update changes your language, a note at the top says so once, with a button that takes you back to English.
+- Dates, numbers and units such as km/h and GB follow the language you use.
+- No native speaker has checked the translations yet. If something reads wrong, use “Report a wrong translation” next to the Language setting.
+- Some things stay in English: these update notes, feature names such as Mod Storage, Mod Health and My Server, and the titles and descriptions that mod creators write.
+- Loadout is now spelled the same way everywhere in the app.
+- Fixed: a long folder path could run out of the Live Dashboard setup window.
 
 Full changelog: https://beammodmanager.com/changelog/</releaseNotes>
     <copyright>Copyright © 2026 NickTheGrizzly</copyright>
