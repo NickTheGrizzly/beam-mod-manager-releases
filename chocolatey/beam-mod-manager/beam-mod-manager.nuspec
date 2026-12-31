@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>beam-mod-manager</id>
-    <version>0.14.0</version>
+    <version>0.14.1</version>
     <title>Beam Mod Manager</title>
     <authors>NickTheGrizzly</authors>
     <owners>NickTheGrizzly</owners>
@@ -13,14 +13,22 @@
     <packageSourceUrl>https://github.com/NickTheGrizzly/beam-mod-manager-releases/tree/main/chocolatey/beam-mod-manager</packageSourceUrl>
     <docsUrl>https://beammodmanager.com/faq</docsUrl>
     <bugTrackerUrl>https://discord.gg/dR43TEaQ4f</bugTrackerUrl>
-    <releaseNotes>- New: Beam Mod Manager speaks German and Russian. Every screen, message, tooltip and share image, the tray menu and the page you see after connecting Patreon are translated. Free for everyone.
-- Beam Mod Manager uses the first language in your Windows settings. You can choose System, English, Deutsch or Русский in Settings under Language at any time. It changes right away, without a restart.
-- If this update changes your language, a note at the top says so once, with a button that takes you back to English.
-- Dates, numbers and units such as km/h and GB follow the language you use.
-- No native speaker has checked the translations yet. If something reads wrong, use “Report a wrong translation” next to the Language setting.
-- Some things stay in English: these update notes, feature names such as Mod Storage, Mod Health and My Server, and the titles and descriptions that mod creators write.
-- Loadout is now spelled the same way everywhere in the app.
-- Fixed: a long folder path could run out of the Live Dashboard setup window.
+    <releaseNotes>- When BeamNG starts, Beam Mod Manager no longer brings its window out of the tray. It only switches to the Driving Stats page, as before, so the Live Dashboard is there when you open it.
+- A maximized window that is in the tray or in the background no longer shows or re-sizes itself when the screen resolution changes. It adjusts the next time you click it.
+- Fixed: closing Beam Mod Manager to the tray in the first seconds after starting it could bring the window straight back.
+- Clicking Launch while BeamNG is running or has just been started no longer starts it a second time. Beam Mod Manager says so instead.
+- If BeamNG or the BeamMP launcher cannot be started, Beam Mod Manager now says so.
+- “Rebuild Mod Database” now asks first and says what it does: BeamNG switches every mod in its mods folder back on, including mods you switched off in the game’s own mod manager. The old text called it harmless.
+- Settings no longer suggests the repo folder as your mods folder. BeamNG downloads its own mods there and deletes older duplicates.
+- “Clear BeamMP Mods Folder” removes a file only when Beam Mod Manager can confirm that it went to the Recycle Bin. Every other file stays where it is.
+- Corrected texts: Launch starts the game directly and uses Steam only if that fails, and a mod turned on across two drives is a real copy.
+- Fixed: the “BeamNG updated” note could not be closed when its file could not be saved.
+- Fixed: the star in a mod’s details did not say that clicking it removes a favorite.
+- The details of a mod with a very long description respond faster once they are open.
+- Fixed: a rescan that could not reach Mod Storage listed mods as removed although it removed nothing.
+- Fixed: picking a new cover could leave a mod without one if the picture could not be saved.
+- F11, Ctrl+R, Ctrl+W, Ctrl+M and the developer tools shortcut no longer do anything in Beam Mod Manager. They came from a built-in menu that was never meant to be reachable.
+- Updated a library used by the updater.
 
 Full changelog: https://beammodmanager.com/changelog/</releaseNotes>
     <copyright>Copyright © 2026 NickTheGrizzly</copyright>
